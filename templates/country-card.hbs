@@ -1,0 +1,13 @@
+<div class="country-card" style="border: 1px solid #ccc; padding: 10px; margin: 10px; width: 250px;">
+  <img src="{{flag}}" alt="{{name}} flag" width="100%" />
+  <h2>{{name}}</h2>
+  <p><strong>Столиця:</strong> {{capital}}</p>
+  <p><strong>Валюта:</strong> {{currency}}</p>
+  <p><strong>Мова:</strong> {{language}}</p>
+  <p><strong>Населення:</strong> {{population}}</p>
+  {{#if infected}}
+    <p style="color:red;">Інфіковано</p>
+  {{else}}
+    <p style="color:green;">Без інфекцій</p>
+  {{/if}}
+</div>
